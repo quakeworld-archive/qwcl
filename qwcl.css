@@ -1,0 +1,84 @@
+body {
+	margin: 0;
+	color: #000000;
+	background-color: #B9BA74;
+}
+.bar {
+	font-family: verdana, sans-serif;
+        font-size: 95%;
+        font-weight: bold;
+	padding-left: 10px;
+}
+.bar a:link, .bar a:visited {
+        text-decoration : none;
+        color: #343509;
+}
+.bar a:hover { 
+	color: #FFFFFF;
+}
+.barscores {
+	font-family: verdana, sans-serif;
+        font-size: 80%;
+        font-weight: bold;
+	padding-left: 10px;
+}
+.barscores a:link, .barscores a:visited {
+        text-decoration : none;
+        color: #343509;
+}
+.barscores a:hover { 
+	color: #FFFFFF;
+}
+.text {
+	font-family: verdana, sans-serif;
+	font-size: 80%;
+}
+.text a:link, .text a:visited {
+        text-decoration : underline;
+        color: #000000;
+}
+.texth {
+	font-family: verdana, sans-serif;
+	font-size: 90%;
+	font-weight: bold;
+}
+.url {
+	font-family: verdana, sans-serif;
+	font-size: 80%;
+}
+.url a:link, .url a:visited {
+        text-decoration : none;
+        color: #000000;
+}
+.small {
+        font-size: 10%;
+}
+.matches td {
+	padding-right: 4px;
+	white-space: nowrap;
+}
+.matches .text {
+	font: 12px arial, sans-serif;
+}
+.review-link {
+	border: 0;
+	padding: 0;
+	background: none;
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.review {
+	white-space: normal;
+	font: 14px/1.4 arial, sans-serif;
+	box-sizing: border-box;
+	width: min(95vw, 640px);
+	border: 0;
+	padding: 24px;
+	background: #1C1C1C;
+	color: #FFFFFF;
+}
+.review::backdrop {
+	background: rgb(0 0 0 / 85%);
+}
